@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Python Virtual Environments & Cache
+ml_service/venv/
+ml_service/.venv/
+**/__pycache__/
+**/*.pyc
+
+# Local Database Files
+backend/cybershield.db
+backend/cybershield.db-journal
+backend/cybershield.db-wal
+backend/cybershield.db-shm
+
+# Log Uploads and Staged Reports
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/reports/*.pdf
+
+# OS junk
+.DS_Store
+Thumbs.db
